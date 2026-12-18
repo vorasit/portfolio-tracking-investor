@@ -2200,6 +2200,8 @@
   "0076CA104": {"ticker":"AEG","name":"AEGON LTD-NY REG SHR","figi":"BBG000CKQSN6"},
   "00770C101": {"ticker":"ARQ","name":"ARQ INC","figi":"BBG000JFNL85"},
   "00770K202": {"ticker":"AMTX","name":"AEMETIS INC","figi":"BBG000BWBZY9"},
+  "00770X188": {"ticker":"PZLV","name":"PZENA US LRG CAP VAL ETF","figi":"BBG02187KJF1"},
+  "00770X196": {"ticker":"PZIV","name":"PZENA INTERNATIONAL VAL ETF","figi":"BBG02187WWB3"},
   "00773J202": {"ticker":"SYRE","name":"SPYRE THERAPEUTICS INC","figi":"BBG0067L94B2"},
   "00773T101": {"ticker":"ASIX","name":"ADVANSIX INC","figi":"BBG00CWTTQ41"},
   "00773U207": null,
